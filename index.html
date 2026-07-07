@@ -241,6 +241,117 @@ input::placeholder{color:#9fb3a7}
 .votebtn{flex:1;background:#f3f8f4;border:1px solid var(--line);color:var(--text);border-radius:14px;padding:12px;font-weight:700;cursor:pointer}
 .votebtn.on{background:var(--green);color:#fff;border-color:var(--green)}
 </style>
+<style id="bold-theme">
+/* ===== BOLD / GEN-Z THEME (donker + lime, plat, dikke randen, grote letters) ===== */
+:root{
+  --bg:#0b0b0b; --bg2:#0f0f0f; --card:#151515; --line:#2b2b2b;
+  --lime:#d4ff3d; --gold:#d4ff3d; --green:#d4ff3d; --terra:#d4ff3d;
+  --text:#f4f4ef; --muted:#8f8f86;
+}
+body{ background:#0b0b0b; color:var(--text); }
+.phone{ background:#0b0b0b; }
+.hdr{ padding:20px 20px 12px; }
+.logo{ font-size:30px; font-weight:800; letter-spacing:-.03em; color:#fff; }
+.logo b{ color:var(--lime); }
+.tag{ color:var(--muted); font-size:12px; }
+.tag,.barlbl,.pmeta span,.stat .l,.empty,.nav button,label{ color:var(--muted); }
+.feedhdr{ color:var(--muted); font-size:11px; letter-spacing:.18em; text-transform:uppercase; font-weight:700; }
+.live{ color:#0b0b0b; background:var(--lime); border:none; font-weight:800; letter-spacing:.03em; }
+
+/* Kaarten: plat, dikke rand, minder rond, geen glow */
+.goal,.post,.stat,.listrow,.sheetbox,.gcard,.frrow{ background:var(--card); border:1.5px solid var(--line); box-shadow:none; }
+.goal,.post{ border-radius:18px; padding:18px; }
+.stat,.listrow{ border-radius:14px; }
+
+.saved{ color:var(--lime); text-shadow:none; font-size:50px; font-weight:800; letter-spacing:-.03em; }
+.saved small,.goal .name{ color:var(--muted); }
+.goal .name b{ color:#fff; }
+.goal .edit{ color:var(--lime); }
+.stat .n{ color:var(--lime); font-weight:800; }
+
+.bar{ background:#1c1c1c; border:1.5px solid var(--line); border-radius:8px; }
+.bar>span{ background:var(--lime); box-shadow:none; }
+
+/* Avatars = initiaal op tegeltje */
+.av{ background:#202020; border:1.5px solid var(--line); color:var(--lime); font-weight:800;
+     font-family:'Space Grotesk',sans-serif; border-radius:12px; font-size:16px; }
+.prof .bigav{ background:#202020; border:1.5px solid var(--line); color:var(--lime); border-radius:20px;
+     font-weight:800; font-size:30px; font-family:'Space Grotesk',sans-serif; }
+
+.ptitle{ color:#fff; font-weight:800; }
+.prof .pname,.sheetbox h3,.onb .big,.gbig,.gcard h4{ color:#fff; }
+.pcap{ color:#cfcfc7; }
+
+/* geld-badge in post */
+.badge{ background:transparent; border:1.5px solid var(--lime); color:var(--lime); border-radius:10px; font-weight:800; }
+.badge .arrow{ color:var(--muted); font-weight:600; }
+
+/* actieknoppen in de feed */
+.kaching{ background:#181818; border:1.5px solid var(--line); color:var(--text); border-radius:12px; font-weight:800; }
+.kaching.on{ background:var(--lime); color:#0b0b0b; border-color:var(--lime); box-shadow:none; }
+.share,.cbtn{ background:#181818; border:1.5px solid var(--line); color:var(--muted); border-radius:12px; font-weight:700; display:flex; align-items:center; gap:6px; }
+.share svg,.cbtn svg{ width:18px; height:18px; stroke:currentColor; fill:none; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+
+/* primaire CTA + formulierknoppen */
+.nobtn{ background:var(--lime); color:#0b0b0b; box-shadow:none; border-radius:16px; font-weight:800; text-transform:uppercase; letter-spacing:.02em; font-size:16px; }
+.nobtn:active{ transform:scale(.985); }
+.save{ background:var(--lime); color:#0b0b0b; box-shadow:none; border-radius:14px; font-weight:800; display:flex; align-items:center; justify-content:center; gap:6px; }
+.save .micon{ width:20px; height:20px; stroke:currentColor; fill:none; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round; }
+.cancel{ background:transparent; border:1.5px solid var(--line); color:var(--muted); border-radius:14px; }
+.joinbtn{ background:#181818; border:1.5px solid var(--line); color:var(--lime); border-radius:14px; font-weight:700; }
+.pbtn{ background:#181818; border:1.5px dashed var(--line); color:var(--muted); border-radius:12px; }
+
+input[type=text],input[type=number]{ background:#101010; border:1.5px solid var(--line); color:var(--text); border-radius:12px; }
+input::placeholder{ color:#6a6a62; }
+
+.nav{ background:rgba(11,11,11,.92); border-top:1.5px solid var(--line); backdrop-filter:blur(10px); }
+.nav button{ color:var(--muted); }
+.nav button.on{ color:var(--lime); }
+.fab{ background:var(--lime); box-shadow:0 10px 24px rgba(212,255,61,.22); border-radius:18px; }
+.fab svg{ stroke:#0b0b0b; }
+
+.sheet,.modal{ background:rgba(0,0,0,.66); }
+.sheetbox{ background:#111; border-top:1.5px solid var(--line); border-radius:22px 22px 0 0; }
+.gbox{ background:#111; border:1.5px solid var(--line); }
+
+.subtab,.modeb{ background:#181818; border:1.5px solid var(--line); color:var(--muted); border-radius:12px; font-weight:700; }
+.subtab.on,.modeb.on{ background:var(--lime); color:#0b0b0b; border-color:var(--lime); }
+.poll{ border:1.5px solid #3a4a12 !important; }
+.votebar{ background:#1c1c1c; }
+.votebar .vskip{ background:var(--lime); }
+.votebtn{ background:#181818; border:1.5px solid var(--line); color:var(--text); border-radius:12px; }
+.votebtn.on{ background:var(--lime); color:#0b0b0b; border-color:var(--lime); }
+
+.badges{ display:flex; flex-wrap:wrap; gap:8px; }
+.badge2{ background:#141414; border:1.5px solid var(--line); color:#6f6f68; border-radius:12px; opacity:1; }
+.badge2.earned{ background:transparent; border-color:var(--lime); color:var(--lime); }
+.badge2 .be{ display:none; }
+
+.fradd{ background:var(--lime); color:#0b0b0b; border-radius:20px; font-weight:800; }
+.fradd.added{ background:#181818; color:var(--muted); border:1.5px solid var(--line); }
+.code{ background:#181818; border:1.5px dashed #4a5a1a; color:var(--lime); }
+.member b{ color:var(--lime); }
+.gm,.member{ color:var(--muted); }
+
+.onb{ background:#0b0b0b; }
+.onb .big{ font-size:40px; font-weight:800; letter-spacing:-.03em; }
+.onb .sub{ color:var(--muted); }
+.onb .go{ background:var(--lime); color:#0b0b0b; box-shadow:none; border-radius:16px; font-weight:800; text-transform:uppercase; }
+.loading{ background:#0b0b0b; color:var(--muted); }
+.spin{ border-color:#2a2a2a; border-top-color:var(--lime); }
+.toast{ background:var(--lime); color:#0b0b0b; font-weight:800; }
+.celebrate{ background:#111; border:1.5px solid var(--lime); color:#fff; }
+.celebrate .big{ color:var(--lime); }
+.kctext{ color:var(--lime); text-shadow:none; }
+.citem{ border-color:var(--line); }
+.citem .ct{ color:var(--text); }
+.cbtn:hover,.share:hover{ border-color:var(--lime); color:var(--lime); }
+
+/* offline-banner past bij donker thema */
+#offbar{ background:#181818; border-bottom:1.5px solid var(--line); color:#cfcfc7; }
+#offbar b{ color:var(--lime); }
+#offbar .x{ color:#cfcfc7; }
+</style>
 </head>
 <body>
 <div class="phone">
@@ -248,7 +359,7 @@ input::placeholder{color:#9fb3a7}
   <div class="screens">
     <div class="screen active" id="sFeed"><div id="pollWrap"></div><div class="feedhdr">Community · iedereen die nee zei</div><div id="feed"></div></div>
     <div class="screen" id="sGoal">
-      <div class="subtabs"><button class="subtab on" data-sub="mine">Mijn doel</button><button class="subtab" data-sub="samen">Samen 👯</button></div>
+      <div class="subtabs"><button class="subtab on" data-sub="mine">Mijn doel</button><button class="subtab" data-sub="samen">Samen</button></div>
       <div id="subMine">
       <div class="goal"><div class="row"><div class="name">Ik spaar voor <b id="gName">…</b></div><button class="edit" id="editGoal">wijzig</button></div>
         <div class="saved">€ <span id="gSaved">0</span><small> / <span id="gTarget">0</span></small></div>
@@ -256,32 +367,32 @@ input::placeholder{color:#9fb3a7}
       <div class="stats3"><div class="stat"><div class="n" id="stNos">0</div><div class="l">keer nee</div></div>
         <div class="stat"><div class="n" id="stStreak">0</div><div class="l">dagen streak</div></div>
         <div class="stat"><div class="n" id="stSaved">€0</div><div class="l">bespaard</div></div></div>
-      <button class="nobtn" id="goalNo">🙅 Ik zei NEE</button>
+      <button class="nobtn" id="goalNo">Ik zei NEE</button>
       <div class="feedhdr" style="margin-top:18px">Jouw nee-momenten</div><div id="mine"></div>
       </div>
       <div id="subSamen" style="display:none">
         <div id="groupList"></div>
-        <button class="nobtn" id="newGroup" style="background:linear-gradient(180deg,#5fe3a6,#3fce8a)">＋ Nieuw groepsdoel</button>
+        <button class="nobtn" id="newGroup">Nieuw groepsdoel</button>
         <button class="joinbtn" id="joinGroup">Code invoeren &amp; meedoen</button>
       </div>
     </div>
     <div class="screen" id="sProf">
-      <div class="prof"><div class="bigav" id="pAv">🫵</div><div class="pname" id="pName">Jij</div><div class="tag" id="pSub"></div></div>
+      <div class="prof"><div class="bigav" id="pAv"></div><div class="pname" id="pName">Jij</div><div class="tag" id="pSub"></div></div>
       <div class="stats3"><div class="stat"><div class="n" id="pTot">€0</div><div class="l">totaal bespaard</div></div>
         <div class="stat"><div class="n" id="pNos">0</div><div class="l">nee's</div></div>
         <div class="stat"><div class="n" id="pStreak">0</div><div class="l">streak</div></div></div>
       <div class="feedhdr" style="margin-top:16px">Badges</div>
       <div id="badges" class="badges"></div>
-      <div class="feedhdr" style="margin-top:16px">Vrienden 👯</div>
+      <div class="feedhdr" style="margin-top:16px">Vrienden</div>
       <div class="crow"><input type="text" id="frSearch" placeholder="Zoek een vriend op naam…" maxlength="30">
-        <button class="save" id="frSearchBtn" style="flex:none;padding:13px 18px">🔍</button></div>
+        <button class="save" id="frSearchBtn" style="flex:none;padding:13px 18px"><svg class="micon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.2-4.2"/></svg></button></div>
       <div id="frResults"></div>
       <div id="frList"></div>
-      <button class="nobtn" id="wrappedBtn" style="background:linear-gradient(90deg,#7b5cff,#ff7a4d);margin-top:18px">🎁 Mijn Brag Wrapped</button>
+      <button class="nobtn" id="wrappedBtn" style="margin-top:18px">Mijn Brag Wrapped</button>
       <div class="feedhdr" style="margin-top:16px">Instellingen</div>
       <div class="listrow" id="setName">Naam wijzigen <b>›</b></div>
       <div class="listrow" id="setGoal">Spaardoel wijzigen <b>›</b></div>
-      <div class="empty">Brag — werktitel · gekoppeld aan Supabase 🟢</div></div>
+      <div class="empty">Brag — werktitel</div></div>
   </div>
   <div class="nav">
     <button class="on" data-screen="sFeed"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>Feed</button>
@@ -290,20 +401,20 @@ input::placeholder{color:#9fb3a7}
   </div>
   <button class="fab" id="navPlus" aria-label="Nieuwe nee toevoegen"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
   <div class="sheet" id="sheet"><div class="sheetbox">
-    <div class="modeseg"><button class="modeb on" data-mode="no">🙅 Ik zei NEE</button><button class="modeb" data-mode="poll">🤔 Twijfel? Vraag</button></div>
-    <h3 id="sheetTitle">Waar zei je nee tegen? 💪</h3>
+    <div class="modeseg"><button class="modeb on" data-mode="no">Ik zei NEE</button><button class="modeb" data-mode="poll">Twijfel? Vraag</button></div>
+    <h3 id="sheetTitle">Waar zei je nee tegen?</h3>
     <label>Het ding (bijv. "Zara-jasje")</label><input type="text" id="fThing" placeholder="Waar zei je nee tegen?" maxlength="60">
     <label>Bedrag dat je bespaarde (€)</label><input type="number" id="fAmount" placeholder="0" min="0" step="0.01">
-    <label>Foto (optioneel)</label><div class="photopick"><label class="pbtn" for="fPhoto">📷 Foto kiezen</label>
+    <label>Foto (optioneel)</label><div class="photopick"><label class="pbtn" for="fPhoto">Foto kiezen</label>
       <input type="file" id="fPhoto" accept="image/*" style="display:none"><img class="preview" id="preview"></div>
-    <label>Bijschrift (optioneel)</label><input type="text" id="fCap" placeholder="Bijna gezwicht. Toch niet. 😤" maxlength="100">
-    <div class="formbtns"><button class="save" id="savePost">Plaats & bespaar 💰</button><button class="cancel" id="cancelForm">Annuleer</button></div>
+    <label>Bijschrift (optioneel)</label><input type="text" id="fCap" placeholder="Bijna gezwicht. Toch niet." maxlength="100">
+    <div class="formbtns"><button class="save" id="savePost">Plaats &amp; bespaar</button><button class="cancel" id="cancelForm">Annuleer</button></div>
   </div></div>
   <div class="modal" id="modal"><div class="modalbox"><img id="cardImg" alt="loud card">
-    <div class="mbtns"><button class="mshare" id="mShare">📲 Deel</button><button class="mdl" id="mDl">⬇ Bewaar</button></div>
+    <div class="mbtns"><button class="mshare" id="mShare">Deel</button><button class="mdl" id="mDl">Bewaar</button></div>
     <div class="mbtns"><button class="mclose" id="mClose">Sluiten</button></div></div></div>
   <div class="sheet" id="csheet"><div class="sheetbox" style="max-height:80vh;display:flex;flex-direction:column">
-    <h3>Reacties 🫶</h3>
+    <h3>Reacties</h3>
     <div id="clist"></div>
     <div class="crow"><input type="text" id="cInput" placeholder="Moedig aan…" maxlength="140">
       <button class="save" id="cSend" style="flex:none;padding:13px 20px">→</button></div>
@@ -314,12 +425,12 @@ input::placeholder{color:#9fb3a7}
   </div></div>
   <div class="onb" id="onb">
     <div class="logo" style="font-size:30px;margin-bottom:18px">Bra<b>g</b></div>
-    <div class="big">Welkom 👋</div>
+    <div class="big">Welkom</div>
     <div class="sub">Zeg nee tegen onnodige aankopen — en wees er trots op. Elke "nee" laat je spaardoel groeien.</div>
     <label>Hoe heet je?</label><input type="text" id="onbName" placeholder="Je voornaam" maxlength="20">
     <label>Waar spaar je voor?</label><input type="text" id="onbGoal" placeholder="bijv. Interrail door Europa" maxlength="40">
     <label>Streefbedrag (€)</label><input type="number" id="onbTarget" placeholder="1500" min="1">
-    <button class="go" id="onbGo">Beginnen 🚀</button>
+    <button class="go" id="onbGo">Beginnen</button>
   </div>
   <div class="loading" id="loading"><div class="spin"></div><div>Verbinden…</div></div>
   <div class="toast" id="toast"></div>
@@ -332,6 +443,10 @@ const SUPA_URL='https://fokuhtlddlettsodofcj.supabase.co';
 const SUPA_KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZva3VodGxkZGxldHRzb2RvZmNqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODAyMjk5ODEsImV4cCI6MjA5NTgwNTk4MX0.VeffWQeVdcV6PsDp0_wAiU_Cu4Lb0TwFsUr3W-LDshs';
 let SB = window.supabase.createClient(SUPA_URL, SUPA_KEY, { auth:{ persistSession:true, autoRefreshToken:true } });
 const $=id=>document.getElementById(id);
+function initial(n){n=(n||'').trim();return n?n[0].toUpperCase():'?';}
+const IC_COMMENT='<svg viewBox="0 0 24 24"><path d="M4 5h16v10H9l-4 3v-3H4z"/></svg>';
+const IC_SHARE='<svg viewBox="0 0 24 24"><path d="M12 3v12"/><path d="M8 7l4-4 4 4"/><path d="M5 12v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7"/></svg>';
+const IC_SEARCH='<svg class="micon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.2-4.2"/></svg>';
 
 let user=null, profile=null, POSTS=[], KA={}, KAMINE={}, CMT={}, curCommentPost=null, GROUPS=[], pendingGroup=null, FRIENDS=[], FRIENDPROFILES=[], POLLS=[], PV={}, PVMINE={}, createMode='no';
 
@@ -401,19 +516,19 @@ async function loadGroups(){
 }
 function genCode(){const c='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';let s='';for(let i=0;i<6;i++)s+=c[Math.floor(Math.random()*c.length)];return s;}
 function renderGroups(){const el=$('groupList');if(!el)return;
-  if(!GROUPS.length){el.innerHTML='<div class="empty">Nog geen groepsdoelen.<br>Maak er één en nodig vrienden uit met een code 👯</div>';return;}
+  if(!GROUPS.length){el.innerHTML='<div class="empty">Nog geen groepsdoelen.<br>Maak er één en nodig vrienden uit met een code</div>';return;}
   el.innerHTML='';GROUPS.forEach(g=>{const pct=Math.min(100,g.target?g.saved/g.target*100:0);
     const d=document.createElement('div');d.className='gcard';
     d.innerHTML='<h4>'+esc(g.name)+'</h4><div class="bar"><span style="width:'+pct+'%"></span></div><div class="gm">€'+Math.round(g.saved)+' / €'+g.target+' · '+g.members.length+' leden</div>';
     d.onclick=()=>openGroup(g.id);el.appendChild(d);});}
 function openGroup(id){const g=GROUPS.find(x=>x.id===id);if(!g)return;const pct=Math.min(100,g.target?g.saved/g.target*100:0);
-  let h='<h3 style="font-size:20px;margin-bottom:2px">'+esc(g.name)+'</h3><div class="gm" style="margin-bottom:10px">Samen sparen 👯</div>';
+  let h='<h3 style="font-size:20px;margin-bottom:2px">'+esc(g.name)+'</h3><div class="gm" style="margin-bottom:10px">Samen sparen</div>';
   h+='<div class="gbig">€'+Math.round(g.saved)+' <span style="font-size:15px;color:var(--muted)">/ €'+g.target+'</span></div>';
   h+='<div class="bar" style="margin:10px 0 4px"><span style="width:'+pct+'%"></span></div>';
   h+='<div class="feedhdr" style="margin-top:14px">Leden</div>';
   g.members.forEach(m=>{h+='<div class="member"><span>'+esc(m.name||'Lid')+'</span><b>€'+Math.round(m.contrib)+'</b></div>';});
   h+='<div style="margin:14px 0"><span class="gm">Nodig vrienden uit met code </span><span class="code">'+esc(g.invite_code)+'</span></div>';
-  h+='<button class="nobtn" id="gNo">🙅 Ik zei NEE voor dit doel</button>';
+  h+='<button class="nobtn" id="gNo">Ik zei NEE voor dit doel</button>';
   if(g.posts.length)h+='<div class="feedhdr" style="margin-top:16px">Groeps-feed</div>';
   $('gdetail').innerHTML=h;
   if(g.posts.length)g.posts.forEach(p=>$('gdetail').appendChild(postEl(p)));
@@ -426,7 +541,7 @@ async function createGroup(){const name=prompt('Naam van het groepsdoel? (bijv. 
     await loadGroups();renderGroups();openGroup(r.data.id);}catch(e){toast('Mislukt: '+(e.message||e));}}
 async function joinGroupFn(){const code=(prompt('Voer de groepscode in:')||'').trim().toUpperCase();if(!code)return;
   try{const r=await SB.from('groups').select('*').eq('invite_code',code);
-    if(!r.data||!r.data.length){toast('Geen groep met die code 🤔');return;}
+    if(!r.data||!r.data.length){toast('Geen groep met die code');return;}
     try{await SB.from('group_members').insert({group_id:r.data[0].id,user_id:user.id,name:profile.name});}catch(e){}
     await loadGroups();renderGroups();openGroup(r.data[0].id);}catch(e){toast('Mislukt: '+(e.message||e));}}
 /* ---- polls (kopen of niet?) ---- */
@@ -436,24 +551,24 @@ async function loadPolls(){POLLS=[];PV={};PVMINE={};
   if(ids.length){const v=await SB.from('poll_votes').select('poll_id,user_id,vote').in('poll_id',ids);
     (v.data||[]).forEach(x=>{PV[x.poll_id]=PV[x.poll_id]||{buy:0,skip:0};PV[x.poll_id][x.vote]=(PV[x.poll_id][x.vote]||0)+1;if(x.user_id===user.id)PVMINE[x.poll_id]=x.vote;});}}
 function renderPolls(){const el=$('pollWrap');if(!el)return;if(!POLLS.length){el.innerHTML='';return;}
-  el.innerHTML='<div class="feedhdr">🤔 Twijfels — help elkaar kiezen</div>';POLLS.forEach(p=>el.appendChild(pollEl(p)));}
+  el.innerHTML='<div class="feedhdr">Twijfels — help elkaar kiezen</div>';POLLS.forEach(p=>el.appendChild(pollEl(p)));}
 function pollEl(p){const t=PV[p.id]||{buy:0,skip:0};const total=(t.buy||0)+(t.skip||0);const my=PVMINE[p.id];const mine=p.user_id===user.id;
   const skipPct=total?Math.round((t.skip||0)/total*100):50;
   const el=document.createElement('div');el.className='post poll';
-  el.innerHTML='<div class="phead"><div class="av">'+(p.avatar||'🤔')+'</div><div class="pmeta"><b>'+esc(p.name||'Iemand')+'</b><span>'+timeAgo(p.created_at)+(mine?' · jij':'')+' · twijfelt</span></div></div>'
+  el.innerHTML='<div class="phead"><div class="av">'+initial(p.name)+'</div><div class="pmeta"><b>'+esc(p.name||'Iemand')+'</b><span>'+timeAgo(p.created_at)+(mine?' · jij':'')+' · twijfelt</span></div></div>'
    +'<div class="ptitle">Kopen of niet? '+esc(p.thing)+' <span style="color:var(--gold)">€'+fmt(p.amount)+'</span></div>'
    +'<div class="votebar"><div class="vskip" style="width:'+skipPct+'%"></div></div>'
-   +'<div class="votelbl"><span>👎 niet kopen · '+(t.skip||0)+'</span><span>'+(t.buy||0)+' · kopen 👍</span></div>';
-  if(mine){el.innerHTML+='<div class="actions" style="margin-top:10px"><button class="votebtn on dec" data-d="skip">💪 Ik zei NEE</button><button class="votebtn dec" data-d="buy">Toch gekocht</button></div>';}
-  else{el.innerHTML+='<div class="actions" style="margin-top:10px"><button class="votebtn'+(my==='skip'?' on':'')+' vt" data-v="skip">👎 Niet kopen</button><button class="votebtn'+(my==='buy'?' on':'')+' vt" data-v="buy">👍 Kopen</button></div>';}
+   +'<div class="votelbl"><span>niet kopen · '+(t.skip||0)+'</span><span>'+(t.buy||0)+' · kopen</span></div>';
+  if(mine){el.innerHTML+='<div class="actions" style="margin-top:10px"><button class="votebtn on dec" data-d="skip">Ik zei NEE</button><button class="votebtn dec" data-d="buy">Toch gekocht</button></div>';}
+  else{el.innerHTML+='<div class="actions" style="margin-top:10px"><button class="votebtn'+(my==='skip'?' on':'')+' vt" data-v="skip">Niet kopen</button><button class="votebtn'+(my==='buy'?' on':'')+' vt" data-v="buy">Kopen</button></div>';}
   if(mine){el.querySelectorAll('.dec').forEach(b=>b.onclick=()=>decidePoll(p,b.dataset.d));}
   else{el.querySelectorAll('.vt').forEach(b=>b.onclick=()=>votePoll(p.id,b.dataset.v));}
   return el;}
 async function addPoll(thing,amount){const r=await SB.from('polls').insert({user_id:user.id,name:profile.name,avatar:profile.avatar||'🤔',thing,amount});if(r.error)throw r.error;}
 async function votePoll(id,vote){try{await SB.from('poll_votes').upsert({poll_id:id,user_id:user.id,vote:vote});PVMINE[id]=vote;await loadPolls();renderPolls();}catch(e){toast('Mislukt: '+(e.message||e));}}
 async function decidePoll(p,d){try{await SB.from('polls').update({status:d==='skip'?'skipped':'bought'}).eq('id',p.id);
-  if(d==='skip'){await addPost(p.thing,p.amount,'Mijn vrienden hielpen me kiezen 🙌',null,null);kachingSound();}
-  await refresh();if(d==='skip')celebrate('Sterk! 💪','Je zei nee dankzij je vrienden');}catch(e){toast('Mislukt: '+(e.message||e));}}
+  if(d==='skip'){await addPost(p.thing,p.amount,'Mijn vrienden hielpen me kiezen',null,null);kachingSound();}
+  await refresh();if(d==='skip')celebrate('Sterk!','Je zei nee dankzij je vrienden');}catch(e){toast('Mislukt: '+(e.message||e));}}
 async function addPost(thing,amount,caption,photoDataUrl,groupId){
   let photo_url=null;
   if(photoDataUrl){
@@ -483,15 +598,15 @@ function renderGoal(){
   $('gLbl').textContent=`Nog €${Math.round(Math.max(0,gt-saved))} te gaan`;
   $('stNos').textContent=mine.length;$('stStreak').textContent=computeStreak(mine.map(p=>p.created_at));$('stSaved').textContent='€'+Math.round(saved);
   const m=$('mine');
-  if(!mine.length){m.innerHTML='<div class="empty">Nog geen nee-momenten.<br>Tik op ➕ en zeg je eerste NEE 💪</div>';}
+  if(!mine.length){m.innerHTML='<div class="empty">Nog geen nee-momenten.<br>Tik op + en zeg je eerste NEE</div>';}
   else{m.innerHTML='';mine.forEach(p=>m.appendChild(postEl(p)));}
 }
 function renderProf(){
-  $('pAv').textContent=profile?.avatar||'🫵';$('pName').textContent=profile?.name||'Jij';
+  $('pAv').textContent=initial(profile?.name);$('pName').textContent=profile?.name||'Jij';
   $('pSub').textContent=profile?.goal_name?('Spaart voor '+profile.goal_name):'';
   const mine=myPosts();const saved=mine.reduce((a,p)=>a+Number(p.amount),0);
   const st=computeStreak(mine.map(p=>p.created_at));
-  $('pTot').textContent='€'+Math.round(saved);$('pNos').textContent=mine.length;$('pStreak').textContent=(st>0?'🔥':'')+st;
+  $('pTot').textContent='€'+Math.round(saved);$('pNos').textContent=mine.length;$('pStreak').textContent=st;
   renderBadges();renderFriends();
 }
 function computeBadges(){const mine=myPosts();const saved=mine.reduce((a,p)=>a+Number(p.amount),0);const st=computeStreak(mine.map(p=>p.created_at));
@@ -503,14 +618,14 @@ async function loadFriends(){const r=await SB.from('friends').select('friend_id'
   if(FRIENDS.length){const p=await SB.from('profiles').select('id,name,avatar').in('id',FRIENDS);FRIENDPROFILES=p.data||[];}else FRIENDPROFILES=[];}
 function renderFriends(){const el=$('frList');if(!el)return;if(!FRIENDPROFILES.length){el.innerHTML='';return;}
   el.innerHTML='<div class="feedhdr" style="margin-top:14px">Jouw vrienden ('+FRIENDPROFILES.length+')</div>';
-  FRIENDPROFILES.forEach(p=>{const d=document.createElement('div');d.className='frrow';d.innerHTML='<div class="av">'+(p.avatar||'🙂')+'</div><b>'+esc(p.name||'Iemand')+'</b>';el.appendChild(d);});}
+  FRIENDPROFILES.forEach(p=>{const d=document.createElement('div');d.className='frrow';d.innerHTML='<div class="av">'+initial(p.name)+'</div><b>'+esc(p.name||'Iemand')+'</b>';el.appendChild(d);});}
 async function searchFriends(){const q=$('frSearch').value.trim();if(q.length<2){toast('Typ minstens 2 letters');return;}
   const r=await SB.from('profiles').select('id,name,avatar').ilike('name','%'+q+'%').neq('id',user.id).limit(20);renderFrResults(r.data||[]);}
-function renderFrResults(list){const el=$('frResults');el.innerHTML='';if(!list.length){el.innerHTML='<div class="empty">Niemand gevonden 🤷</div>';return;}
+function renderFrResults(list){const el=$('frResults');el.innerHTML='';if(!list.length){el.innerHTML='<div class="empty">Niemand gevonden</div>';return;}
   list.forEach(p=>{const d=document.createElement('div');d.className='frrow';const added=FRIENDS.includes(p.id);
-    d.innerHTML='<div class="av">'+(p.avatar||'🙂')+'</div><b>'+esc(p.name||'Iemand')+'</b><button class="fradd'+(added?' added':'')+'">'+(added?'✓ Vriend':'+ Toevoegen')+'</button>';
+    d.innerHTML='<div class="av">'+initial(p.name)+'</div><b>'+esc(p.name||'Iemand')+'</b><button class="fradd'+(added?' added':'')+'">'+(added?'✓ Vriend':'+ Toevoegen')+'</button>';
     d.querySelector('.fradd').onclick=async()=>{if(FRIENDS.includes(p.id))return;
-      try{await SB.from('friends').insert({user_id:user.id,friend_id:p.id});FRIENDS.push(p.id);await loadFriends();renderFriends();searchFriends();toast('Vriend toegevoegd! 🎉');}catch(e){toast('Mislukt: '+(e.message||e));}};
+      try{await SB.from('friends').insert({user_id:user.id,friend_id:p.id});FRIENDS.push(p.id);await loadFriends();renderFriends();searchFriends();toast('Vriend toegevoegd!');}catch(e){toast('Mislukt: '+(e.message||e));}};
     el.appendChild(d);});}
 function confetti(){const layer=$('burst');if(!layer)return;const cols=['#ffd16a','#1fbe86','#ff7a4d','#52dd9b','#f0a93b','#e98a5b'];
   for(let i=0;i<70;i++){const c=document.createElement('div');c.className='confetti';c.style.left=(Math.random()*100)+'%';
@@ -519,20 +634,20 @@ function confetti(){const layer=$('burst');if(!layer)return;const cols=['#ffd16a
 function celebrate(title,sub){const layer=$('burst');if(!layer)return;const d=document.createElement('div');d.className='celebrate';
   d.innerHTML='<div class="big">'+title+'</div>'+sub;layer.appendChild(d);setTimeout(()=>d.remove(),1600);confetti();}
 function checkMilestone(before,after,target){if(!target)return;const bp=before/target*100,ap=after/target*100;
-  for(const m of [25,50,75,100]){if(bp<m&&ap>=m){celebrate(m>=100?'Doel gehaald! 🎉':m+'% gehaald! 🎉',m>=100?'Wat een topper 👏':'Je bent goed bezig!');break;}}}
+  for(const m of [25,50,75,100]){if(bp<m&&ap>=m){celebrate(m>=100?'Doel gehaald!':m+'% gehaald!',m>=100?'Wat een topper':'Je bent goed bezig!');break;}}}
 function postEl(p){
   const on=KAMINE[p.id], cnt=KA[p.id]||0, mine=p.user_id===user.id;
   const el=document.createElement('div');el.className='post';
-  el.innerHTML=`<div class="phead"><div class="av">${p.avatar||'🙂'}</div>
+  el.innerHTML=`<div class="phead"><div class="av">${initial(p.name)}</div>
      <div class="pmeta"><b>${esc(p.name||'Iemand')}</b><span>${timeAgo(p.created_at)} ${mine?'· jij':''}</span></div></div>
    <div class="ptitle">Zei nee tegen: ${esc(p.thing)}</div>
    ${p.photo_url?`<img class="pphoto" src="${p.photo_url}">`:''}
    <div class="badge">€${fmt(p.amount)} bespaard <span class="arrow">→ ${esc(p.goal||'doel')}</span></div>
    ${p.caption?`<div class="pcap">${esc(p.caption)}</div>`:''}
    <div class="actions">
-     <button class="kaching ${on?'on':''}" data-id="${p.id}"><span class="em">💰</span> Ka-ching · <span class="cnt">${cnt}</span></button>
-     <button class="cbtn">💬 ${CMT[p.id]||0}</button>
-     <button class="share">📸</button></div>`;
+     <button class="kaching ${on?'on':''}" data-id="${p.id}">Ka-ching · <span class="cnt">${cnt}</span></button>
+     <button class="cbtn">${IC_COMMENT}<span class="cn">${CMT[p.id]||0}</span></button>
+     <button class="share">${IC_SHARE}</button></div>`;
   el.querySelector('.kaching').onclick=async function(){const id=this.dataset.id;
     await toggleKaching(id);
     this.classList.toggle('on',!!KAMINE[id]);
@@ -542,7 +657,7 @@ function postEl(p){
   el.querySelector('.cbtn').onclick=()=>openComments(p.id);
   return el;
 }
-function renderFeed(){const f=$('feed');if(!POSTS.length){f.innerHTML='<div class="empty">Nog stil hier… 🤫<br>Wees de eerste: tik op ➕ en zeg NEE tegen iets.</div>';return;}
+function renderFeed(){const f=$('feed');if(!POSTS.length){f.innerHTML='<div class="empty">Nog stil hier…<br>Wees de eerste: tik op + en zeg NEE tegen iets.</div>';return;}
   f.innerHTML='';POSTS.forEach(p=>f.appendChild(postEl(p)));}
 
 /* ---- nav ---- */
@@ -556,7 +671,7 @@ let photoData=null;
 function openSheet(){$('sheet').classList.add('open');}
 function closeSheet(){$('sheet').classList.remove('open');clearForm();pendingGroup=null;createMode='no';
   document.querySelectorAll('.modeb').forEach(x=>x.classList.toggle('on',x.dataset.mode==='no'));
-  $('sheetTitle').textContent='Waar zei je nee tegen? 💪';$('savePost').textContent='Plaats & bespaar 💰';}
+  $('sheetTitle').textContent='Waar zei je nee tegen?';$('savePost').textContent='Plaats & bespaar';}
 $('navPlus').onclick=()=>{pendingGroup=null;openSheet();};$('goalNo').onclick=()=>{pendingGroup=null;openSheet();};$('cancelForm').onclick=closeSheet;
 $('sheet').onclick=e=>{if(e.target.id==='sheet')closeSheet();};
 $('fPhoto').onchange=e=>{const file=e.target.files[0];if(!file)return;const r=new FileReader();
@@ -566,13 +681,13 @@ $('fPhoto').onchange=e=>{const file=e.target.files[0];if(!file)return;const r=ne
 function clearForm(){$('fThing').value='';$('fAmount').value='';$('fCap').value='';photoData=null;const p=$('preview');p.style.display='none';p.src='';$('fPhoto').value='';}
 $('savePost').onclick=async()=>{
   const thing=$('fThing').value.trim(),amt=parseFloat($('fAmount').value)||0;
-  if(!thing||amt<=0){alert('Vul in waar je nee tegen zei én het bedrag 🙂');return;}
+  if(!thing||amt<=0){alert('Vul in waar je nee tegen zei én het bedrag');return;}
   const btn=$('savePost');btn.disabled=true;btn.textContent='Bezig…';
   if(createMode==='poll'){
     try{await addPoll(thing,amt);closeSheet();await refresh();
       document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));$('sFeed').classList.add('active');
       document.querySelectorAll('.nav button[data-screen]').forEach(x=>x.classList.toggle('on',x.dataset.screen==='sFeed'));
-      toast('Je vrienden kunnen nu stemmen 🤔');}
+      toast('Je vrienden kunnen nu stemmen');}
     catch(e){toast('Mislukt: '+(e.message||e));}
     btn.disabled=false;return;}
   const grp=pendingGroup;
@@ -590,7 +705,7 @@ $('savePost').onclick=async()=>{
     checkMilestone(beforeSaved,afterSaved,tgt);
     setTimeout(()=>openCard(justPosted),900);
   }catch(e){toast('Er ging iets mis: '+(e.message||e));}
-  btn.disabled=false;btn.textContent='Plaats & bespaar 💰';
+  btn.disabled=false;btn.textContent='Plaats & bespaar';
 };
 
 /* ---- loud card ---- */
@@ -649,11 +764,11 @@ function subscribeRealtime(){
   try{
     SB.channel('rt-posts').on('postgres_changes',{event:'INSERT',schema:'public',table:'posts'},async(payload)=>{
       const p=payload.new; if(!p||p.user_id===user.id)return;
-      toast((p.name||'Iemand')+' zei net nee 💪'); kachingSound(); try{await refresh();}catch(e){}
+      toast((p.name||'Iemand')+' zei net nee'); kachingSound(); try{await refresh();}catch(e){}
     }).subscribe();
     SB.channel('rt-polls')
       .on('postgres_changes',{event:'*',schema:'public',table:'poll_votes'},async()=>{try{await loadPolls();renderPolls();}catch(e){}})
-      .on('postgres_changes',{event:'INSERT',schema:'public',table:'polls'},async(payload)=>{const p=payload.new;if(p&&p.user_id!==user.id)toast((p.name||'Iemand')+' twijfelt over een aankoop 🤔');try{await loadPolls();renderPolls();}catch(e){}})
+      .on('postgres_changes',{event:'INSERT',schema:'public',table:'polls'},async(payload)=>{const p=payload.new;if(p&&p.user_id!==user.id)toast((p.name||'Iemand')+' twijfelt over een aankoop');try{await loadPolls();renderPolls();}catch(e){}})
       .subscribe();
   }catch(e){}
 }
@@ -663,7 +778,7 @@ async function openComments(id){curCommentPost=id;$('csheet').classList.add('ope
   const { data } = await SB.from('comments').select('*').eq('post_id',id).order('created_at',{ascending:true});
   renderComments(data||[]);}
 function renderComments(list){const el=$('clist');
-  if(!list.length){el.innerHTML='<div class="empty">Nog geen reacties.<br>Wees de eerste die aanmoedigt 🫶</div>';return;}
+  if(!list.length){el.innerHTML='<div class="empty">Nog geen reacties.<br>Wees de eerste die aanmoedigt</div>';return;}
   el.innerHTML='';list.forEach(c=>{const d=document.createElement('div');d.className='citem';
     d.innerHTML=`<b>${esc(c.name||'Iemand')}</b><span class="cm">${timeAgo(c.created_at)}</span><div class="ct">${esc(c.text)}</div>`;el.appendChild(d);});
   el.scrollTop=el.scrollHeight;}
@@ -686,8 +801,8 @@ $('frSearchBtn').onclick=searchFriends;
 $('frSearch').addEventListener('keydown',e=>{if(e.key==='Enter')searchFriends();});
 document.querySelectorAll('.modeb').forEach(b=>{b.onclick=()=>{createMode=b.dataset.mode;
   document.querySelectorAll('.modeb').forEach(x=>x.classList.toggle('on',x===b));
-  $('sheetTitle').textContent=createMode==='poll'?'Waar twijfel je over? 🤔':'Waar zei je nee tegen? 💪';
-  $('savePost').textContent=createMode==='poll'?'Vraag mijn vrienden 🤔':'Plaats & bespaar 💰';};});
+  $('sheetTitle').textContent=createMode==='poll'?'Waar twijfel je over?':'Waar zei je nee tegen?';
+  $('savePost').textContent=createMode==='poll'?'Vraag mijn vrienden':'Plaats & bespaar';};});
 $('gClose').onclick=()=>$('gmodal').classList.remove('open');
 $('gmodal').onclick=e=>{if(e.target.id==='gmodal')$('gmodal').classList.remove('open');};
 
@@ -700,10 +815,10 @@ $('setGoal').onclick=editGoal;$('editGoal').onclick=editGoal;
 /* ---- onboarding ---- */
 $('onbGo').onclick=async()=>{
   const n=$('onbName').value.trim(),gn=$('onbGoal').value.trim(),tg=parseInt($('onbTarget').value);
-  if(!n||!gn||!(tg>0)){alert('Vul je naam, doel én bedrag in 🙂');return;}
+  if(!n||!gn||!(tg>0)){alert('Vul je naam, doel én bedrag in');return;}
   $('onbGo').disabled=true;$('onbGo').textContent='Bezig…';
   try{await saveProfile(n,gn,tg);$('onb').classList.remove('open');renderGoal();renderProf();}
-  catch(e){toast('Mislukt: '+e.message);$('onbGo').disabled=false;$('onbGo').textContent='Beginnen 🚀';}
+  catch(e){toast('Mislukt: '+e.message);$('onbGo').disabled=false;$('onbGo').textContent='Beginnen';}
 };
 
 /* ===== OFFLINE / DEMO-MODUS (localStorage) — voorkomt de lege "Load failed"-pagina op iPhone ===== */
@@ -719,9 +834,9 @@ function seedDemo(){
   if(LS.get('seeded'))return;
   const t=Date.now(),iso=m=>new Date(t-m*60000).toISOString();
   const P=[
-    {id:newId(),user_id:'demo-sanne',name:'Sanne',avatar:'🌻',thing:'AirPods Max',amount:579,goal:'Interrail door Europa',caption:'Bijna gezwicht bij de Apple Store 😤',photo_url:null,group_id:null,created_at:iso(45)},
+    {id:newId(),user_id:'demo-sanne',name:'Sanne',avatar:'🌻',thing:'AirPods Max',amount:579,goal:'Interrail door Europa',caption:'Bijna gezwicht bij de Apple Store',photo_url:null,group_id:null,created_at:iso(45)},
     {id:newId(),user_id:'demo-youssef',name:'Youssef',avatar:'⚡',thing:'Nieuwe sneakers',amount:140,goal:'Rijbewijs',caption:'Had ik echt niet nodig.',photo_url:null,group_id:null,created_at:iso(180)},
-    {id:newId(),user_id:'demo-lisa',name:'Lisa',avatar:'🍀',thing:'Uber Eats bestelling',amount:28,goal:'Weekendje weg',caption:'Zelf gekookt = ook lekker 🍝',photo_url:null,group_id:null,created_at:iso(400)},
+    {id:newId(),user_id:'demo-lisa',name:'Lisa',avatar:'🍀',thing:'Uber Eats bestelling',amount:28,goal:'Weekendje weg',caption:'Zelf gekookt = ook lekker',photo_url:null,group_id:null,created_at:iso(400)},
     {id:newId(),user_id:'demo-noor',name:'Noor',avatar:'🎧',thing:'Zoveelste hoodie',amount:65,goal:'Nieuwe laptop',caption:null,photo_url:null,group_id:null,created_at:iso(1300)}
   ];
   LS.set('posts',P);
@@ -729,7 +844,7 @@ function seedDemo(){
     {id:newId(),post_id:P[0].id,user_id:'demo-lisa'},{id:newId(),post_id:P[0].id,user_id:'demo-noor'},
     {id:newId(),post_id:P[1].id,user_id:'demo-sanne'},{id:newId(),post_id:P[2].id,user_id:'demo-youssef'},{id:newId(),post_id:P[2].id,user_id:'demo-noor'}
   ]);
-  LS.set('comments',[{id:newId(),post_id:P[0].id,user_id:'demo-noor',name:'Noor',text:'Sterk! 🙌',created_at:iso(30)}]);
+  LS.set('comments',[{id:newId(),post_id:P[0].id,user_id:'demo-noor',name:'Noor',text:'Sterk!',created_at:iso(30)}]);
   LS.set('seeded',1);
 }
 /* Mini-Supabase op localStorage: dezelfde chainbare API die de app gebruikt, maar 100% lokaal */
@@ -793,7 +908,7 @@ function showOfflineBanner(){
 function goOffline(){
   if(OFFLINE)return;OFFLINE=true;seedDemo();SB=makeLocalSB();showOfflineBanner();
   document.querySelectorAll('.live').forEach(el=>{el.textContent='● demo';});
-  const ps=document.querySelector('#sProf .empty');if(ps)ps.innerHTML='Brag — lokale demo op dit toestel 🟡';
+  const ps=document.querySelector('#sProf .empty');if(ps)ps.innerHTML='Brag — lokale demo op dit toestel';
 }
 
 /* ---- init: probeer live, val bij twijfel binnen 7s terug op offline (nooit een lege pagina) ---- */
