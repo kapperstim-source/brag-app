@@ -25,6 +25,13 @@
   .kaching,.share,.cbtn,.votebtn,.subtab,.modeb,.fradd,.pbtn,.nav button,.save,.cancel,.nobtn,.joinbtn,.listrow{ min-height:44px; }
   .nav button{ min-width:44px; }
   button{ touch-action:manipulation; }
+  /* Zwevende actie-knop (nieuwe 'nee') — rechtsonder, los van de tabbalk */
+  .fab{ position:absolute; right:18px; bottom:calc(90px + env(safe-area-inset-bottom)); z-index:25;
+    width:60px; height:60px; border-radius:20px; border:none; cursor:pointer; padding:0;
+    background:linear-gradient(180deg,#ff8a5c,#ff6a3d); box-shadow:0 12px 26px rgba(255,106,61,.42);
+    display:flex; align-items:center; justify-content:center; transition:transform .12s ease; }
+  .fab:active{ transform:scale(.93); }
+  .fab svg{ width:28px; height:28px; stroke:#fff; fill:none; stroke-width:2.6; stroke-linecap:round; stroke-linejoin:round; }
   /* Offline/demo-banner */
   #offbar{ display:none; position:absolute; left:0; right:0; z-index:65; top:env(safe-area-inset-top);
     background:linear-gradient(180deg,#fff3d6,#ffe9b3); color:#7a5a12; border-bottom:1px solid #f0d488;
@@ -279,10 +286,9 @@ input::placeholder{color:#9fb3a7}
   <div class="nav">
     <button class="on" data-screen="sFeed"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>Feed</button>
     <button data-screen="sGoal"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.4"/></svg>Doel</button>
-    <button class="plus" id="navPlus"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
     <button data-screen="sProf"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20c0-4 3.5-6 7.5-6s7.5 2 7.5 6"/></svg>Profiel</button>
-    <button data-screen="sFeed" style="visibility:hidden"></button>
   </div>
+  <button class="fab" id="navPlus" aria-label="Nieuwe nee toevoegen"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
   <div class="sheet" id="sheet"><div class="sheetbox">
     <div class="modeseg"><button class="modeb on" data-mode="no">🙅 Ik zei NEE</button><button class="modeb" data-mode="poll">🤔 Twijfel? Vraag</button></div>
     <h3 id="sheetTitle">Waar zei je nee tegen? 💪</h3>
